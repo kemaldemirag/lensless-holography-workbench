@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "u02-led-drv-r0-nc01")(type "KiCad")(uri "${KIPRJMOD}/footprints/u02-led-drv-r0-nc01.pretty")(options "")(descr "NC01 project footprint for LT3474 FE16 BA"))
+)

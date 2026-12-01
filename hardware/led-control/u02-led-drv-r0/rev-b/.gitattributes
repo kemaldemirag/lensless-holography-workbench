@@ -1,0 +1,6 @@
+# Keep KiCad source and ERC evidence byte-for-byte for the validation hashes.
+*.kicad_sch -text
+*.kicad_pro -text
+*.kicad_sym -text
+*.rpt -text
+sym-lib-table -text

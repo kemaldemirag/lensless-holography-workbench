@@ -9,4 +9,5 @@ dist/
 artifacts/
 external-fixtures/
 .test-tmp/
+*.kicad_prl
 
